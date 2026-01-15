@@ -1,0 +1,30 @@
+/**
+ * Global theme override - Orange Brand Theme
+ * Consistent with generated logo color
+ */
+
+:root {
+  --ifm-color-primary: #ff7a00;
+  --ifm-color-primary-dark: #e66e00;
+  --ifm-color-primary-darker: #d96500;
+  --ifm-color-primary-darkest: #b85400;
+  --ifm-color-primary-light: #ff8c1a;
+  --ifm-color-primary-lighter: #ff9633;
+  --ifm-color-primary-lightest: #ffb366;
+
+  --ifm-code-font-size: 95%;
+  --docusaurus-highlighted-code-line-bg: rgba(255, 122, 0, 0.12);
+}
+
+/* Dark mode – slightly softer orange for eye comfort */
+[data-theme="dark"] {
+  --ifm-color-primary: #ff9f43;
+  --ifm-color-primary-dark: #ff8a1f;
+  --ifm-color-primary-darker: #ff7f0f;
+  --ifm-color-primary-darkest: #e66e00;
+  --ifm-color-primary-light: #ffb266;
+  --ifm-color-primary-lighter: #ffc285;
+  --ifm-color-primary-lightest: #ffe0bf;
+
+  --docusaurus-highlighted-code-line-bg: rgba(255, 159, 67, 0.25);
+}
